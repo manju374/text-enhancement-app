@@ -78,7 +78,3 @@ Run `database.sql`.
 The Text Enhancement App demonstrates practical implementation of NLP techniques in a secure full-stack application to improve written communication while maintaining data security.
 
 ---
-
-Developed by:  
-M Manjunath  
-BE (ECE), NMIT Bangalore
